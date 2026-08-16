@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #5b5bff;
+  --brand-2: #7d7dff;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #f3f5fa;
+  color: #1f2330;
+  font-family: 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* 让 SVG 图标默认继承 currentColor */
+svg {
+  display: inline-block;
+}
+
+/* 细滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d7d9e6;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c2c5da;
+}
